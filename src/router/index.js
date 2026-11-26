@@ -58,6 +58,11 @@ const routes = [
         component: () => import('../views/ReportManage/index.vue')
       },
       {
+        path: 'expressLedger',
+        name: 'ExpressLedger',
+        component: () => import('../views/ExpressLedger/index.vue')
+      },
+      {
         path: 'extension/manage',
         name: 'ExtensionManage',
         component: () => import('../views/ExtensionManage.vue')

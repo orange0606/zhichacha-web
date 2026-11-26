@@ -1,0 +1,27 @@
+{
+  "query": "先出一张可视化设计稿图：智查查后台「店铺快递补发拒收台账」页面。浅色主题，不要暗色；顶部主视觉与统计卡；三 tab：未完结、已完结、全部；订单卡片列表：卡片内容背景纯白，顶栏左侧店铺名称、订单编号、日期含时分秒，右侧紧急程度/类型标签、状态印章式提示牌；中间商品名称（无值隐藏）；底部采购订单号、发货物流、补发物流（物流公司在单号前、复制芯片），空值字段隐藏；备注默认显示在最后一行，顶部有边框连接线，备注与图标对齐；卡片圆角适中、多使用彩色图标，页面好看、特效适度。",
+  "signature": {
+    "ground": "light",
+    "typeVoice": "sans-cool",
+    "imageWorld": "graphic-abstract",
+    "layoutLogic": "grid",
+    "colorStrategy": "tri-role",
+    "motionVoice": "still"
+  },
+  "why": {
+    "ground": "语义命中 1 个线索",
+    "typeVoice": "语义命中 1 个线索",
+    "imageWorld": "语义命中 1 个线索",
+    "layoutLogic": "语义命中 2 个线索",
+    "colorStrategy": "语义命中 1 个线索",
+    "motionVoice": "query 没给这一维的信号 —— 由你按内容定"
+  },
+  "open": [
+    "motionVoice"
+  ],
+  "divergence": {
+    "vsRecent": [],
+    "min": null,
+    "require": 3
+  }
+}

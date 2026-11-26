@@ -1,0 +1,26 @@
+[
+  {
+    "where": "统计卡区域",
+    "selector": ".stat",
+    "what": "首轮 939px 视口下统计卡退化为单列，纵向占位过高；已将单列断点降至 680px。",
+    "measure": {"count": 3},
+    "fix": "939px 与 1440px 均保持三列，仅窄屏改单列。",
+    "resolved": true
+  },
+  {
+    "where": "订单卡片列表",
+    "selector": ".order-card",
+    "what": "需要确认三种紧急程度与空字段隐藏后的卡片节奏；完整稿中三张卡片均完整显示。",
+    "measure": {"count": 3},
+    "fix": "保留纯白卡片、8px 圆角与顶部紧急程度色条，不使用粗左边条。",
+    "resolved": true
+  },
+  {
+    "where": "状态印章",
+    "selector": ".stamp",
+    "what": "状态需在右侧形成提示牌感，同时不能挤压字段；已统一为小号斜置双线印章。",
+    "measure": {"fontSize": 12, "count": 3},
+    "fix": "待处理/已处理/已完结分别使用琥珀、蓝、绿色，悬停回正。",
+    "resolved": true
+  }
+]

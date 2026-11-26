@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "created": "2026-11-25T23:26:27",
+  "query": "先出一张可视化设计稿图：智查查后台「店铺快递补发拒收台账」页面。浅色主题，不要暗色；顶部主视觉与统计卡；三 tab：未完结、已完结、全部；订单卡片列表：卡片内容背景纯白，顶栏左侧店铺名称、订单编号、日期含时分秒，右侧紧急程度/类型标签、状态印章式提示牌；中间商品名称（无值隐藏）；底部采购订单号、发货物流、补发物流（物流公司在单号前、复制芯片），空值字段隐藏；备注默认显示在最后一行，顶部有边框连接线，备注与图标对齐；卡片圆角适中、多使用彩色图标，页面好看、特效适度。",
+  "contract": {
+    "query": "先出一张可视化设计稿图：智查查后台「店铺快递补发拒收台账」页面。浅色主题，不要暗色；顶部主视觉与统计卡；三 tab：未完结、已完结、全部；订单卡片列表：卡片内容背景纯白，顶栏左侧店铺名称、订单编号、日期含时分秒，右侧紧急程度/类型标签、状态印章式提示牌；中间商品名称（无值隐藏）；底部采购订单号、发货物流、补发物流（物流公司在单号前、复制芯片），空值字段隐藏；备注默认显示在最后一行，顶部有边框连接线，备注与图标对齐；卡片圆角适中、多使用彩色图标，页面好看、特效适度。",
+    "artifactClass": "web",
+    "surface": "web-console",
+    "provenance": "explicit",
+    "operation": "create",
+    "handoff": [
+      "html",
+      "doc"
+    ],
+    "count": {
+      "unit": "模块",
+      "n": null,
+      "mode": "target",
+      "source": "载体默认"
+    },
+    "canvas": {
+      "w": 1440,
+      "h": 900,
+      "source": "载体默认"
+    },
+    "ledger": [
+      {
+        "kind": "文案",
+        "value": "店铺快递补发拒收台账",
+        "block": true
+      },
+      {
+        "kind": "避免",
+        "value": "暗色",
+        "block": false
+      }
+    ],
+    "attachments": [],
+    "skeleton": "console",
+    "title": "先出一张可视化设计稿图：智查查后台「店铺… · 设计方案",
+    "workdir": "D:\\Orange\\SmartCheckProject\\zhichacha-web\\ui-design-runs\\先出一张可视化设计稿图智-20261125-232627-5630",
+    "deliverables": {
+      "doc": {
+        "proposal": "doc/proposal.xml",
+        "canvases": [
+          "doc/canvas-a.html",
+          "doc/canvas-b.html"
+        ],
+        "cover": "doc/cover.html",
+        "coverImage": "shots/cover.jpg",
+        "required": true,
+        "note": "设计思路、设计想法、设计语言、为什么这么设计；窄栏排版画布，像一份印出来的专题"
+      },
+      "product": {
+        "path": "console/index.html",
+        "profile": "web-console",
+        "required": true,
+        "shape": null,
+        "h5Shape": null,
+        "note": "B 端控制台：表格 + 筛选 + 弹窗 + 空/异常状态，1440 与 1920 两档"
+      }
+    },
+    "assetPlan": [
+      {
+        "role": "hero-bg",
+        "how": "image_gen",
+        "slot": "full-bleed",
+        "why": "首屏满版氛围，文字压在上面"
+      },
+      {
+        "role": "icon-set",
+        "how": "svg",
+        "slot": "inline",
+        "why": "图标必须用 SVG——生图出不了透明底"
+      },
+      {
+        "role": "texture",
+        "how": "css",
+        "slot": "layer",
+        "why": "底纹用 CSS 画，不占素材预算"
+      },
+      {
+        "role": "data-visual",
+        "how": "svg",
+        "slot": "layer",
+        "why": "图表用 SVG 画——生图画不了精确数字"
+      },
+      {
+        "role": "number-plate",
+        "how": "css",
+        "slot": "layer",
+        "why": "巨数字版面用 CSS，字要能选中"
+      },
+      {
+        "role": "material-detail",
+        "how": "image_gen",
+        "slot": "full-bleed",
+        "why": "材质微距通栏"
+      },
+      {
+        "role": "scene-01",
+        "how": "image_gen",
+        "slot": "full-bleed",
+        "why": "使用场景，主体在画面里"
+      }
+    ],
+    "minVisualAssets": 8,
+    "frozen": "2026-11-25T23:26:27",
+    "hash": "4f3896c31c6bbf6c"
+  },
+  "style": {
+    "query": "先出一张可视化设计稿图：智查查后台「店铺快递补发拒收台账」页面。浅色主题，不要暗色；顶部主视觉与统计卡；三 tab：未完结、已完结、全部；订单卡片列表：卡片内容背景纯白，顶栏左侧店铺名称、订单编号、日期含时分秒，右侧紧急程度/类型标签、状态印章式提示牌；中间商品名称（无值隐藏）；底部采购订单号、发货物流、补发物流（物流公司在单号前、复制芯片），空值字段隐藏；备注默认显示在最后一行，顶部有边框连接线，备注与图标对齐；卡片圆角适中、多使用彩色图标，页面好看、特效适度。",
+    "signature": {
+      "ground": "dark",
+      "typeVoice": "sans-cool",
+      "imageWorld": "graphic-abstract",
+      "layoutLogic": "grid",
+      "colorStrategy": "tri-role",
+      "motionVoice": null
+    },
+    "why": {
+      "ground": "语义命中 1 个线索",
+      "typeVoice": "语义命中 1 个线索",
+      "imageWorld": "语义命中 1 个线索",
+      "layoutLogic": "语义命中 2 个线索",
+      "colorStrategy": "语义命中 1 个线索",
+      "motionVoice": "query 没给这一维的信号 —— 由你按内容定"
+    },
+    "open": [
+      "motionVoice"
+    ],
+    "divergence": {
+      "vsRecent": [],
+      "min": null,
+      "require": 3
+    }
+  },
+  "receipts": {
+    "shot": [],
+    "observe": [],
+    "check": [
+      {
+        "ts": "2026-11-25T23:31:00",
+        "profile": "web-console",
+        "target": "console/index.html",
+        "sha": {
+          "console/index.html": "0c3088d3986b"
+        },
+        "block": [],
+        "report": [],
+        "assetCount": null,
+        "passed": true
+      }
+    ],
+    "publish": [],
+    "read": []
+  },
+  "delivery": null
+}

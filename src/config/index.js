@@ -9,6 +9,8 @@ const APP_CONFIG = {
   JD_ORDER_DETAIL_URL: 'https://shop.jd.com/jdm/trade/orders/order-details?orderId=',
   // 京巴士物流同步页
   JBS_EXPRESS_URL: 'https://pay.jingbashi.com/back.php/order/status?ref=addtabs',
+  // 台账「京巴士自动回填」所用插件ID（externally_connectable）；留空则可在弹窗内手动填写并记住
+  LEDGER_EXTENSION_ID: '',
 }
 
 export default APP_CONFIG

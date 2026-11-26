@@ -37,6 +37,10 @@
           <i class="el-icon-s-order"></i>
           <span slot="title">举报管理</span>
         </el-menu-item>
+        <el-menu-item index="/expressLedger">
+          <i class="el-icon-notebook-2"></i>
+          <span slot="title">补发拒收台账</span>
+        </el-menu-item>
         <el-menu-item index="/extension/manage">
           <i class="el-icon-upload2"></i>
           <span slot="title">插件管理</span>
@@ -175,6 +179,7 @@ export default {
         '/villainsSearch': '搜索恶人',
         '/riskSearch': '风险检测',
         '/reportManage': '举报管理',
+        '/expressLedger': '补发拒收台账',
         '/extension/manage': '插件管理'
       }
       return titleMap[this.$route.path] || '智查查'

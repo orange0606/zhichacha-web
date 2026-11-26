@@ -5,7 +5,7 @@
       <div class="toolbar">
         <span class="toolbar-title">📦 浏览器插件版本管理</span>
         <div>
-          <el-button size="small" type="primary" icon="el-icon-plus" @click="openPublishDialog">发布新版本</el-button>
+          <el-button v-if="isAdmin" size="small" type="primary" icon="el-icon-plus" @click="openPublishDialog">发布新版本</el-button>
           <el-button size="small" icon="el-icon-refresh" @click="loadList">刷新</el-button>
           <el-button size="small" type="text" icon="el-icon-view" @click="$router.push('/extension/download')">预览下载页</el-button>
         </div>
@@ -54,7 +54,7 @@
             </el-tag>
           </template>
         </el-table-column>
-        <el-table-column label="操作" width="170" align="center">
+        <el-table-column v-if="isAdmin" label="操作" width="170" align="center">
           <template slot-scope="scope">
             <template v-if="scope.row.canManage">
               <el-button size="mini" :type="scope.row.isPublished ? 'warning' : 'success'" @click="confirmTogglePublish(scope.row)">
@@ -69,7 +69,7 @@
     </el-card>
 
     <!-- 发布新版本弹窗 -->
-    <el-dialog title="发布新版本" :visible.sync="publishDialog" width="560px" :close-on-click-modal="false">
+    <el-dialog v-if="isAdmin" title="发布新版本" :visible.sync="publishDialog" width="560px" :close-on-click-modal="false">
       <el-form :model="form" :rules="rules" ref="publishForm" label-width="100px" size="small">
         <el-form-item label="版本号" prop="version">
           <el-input v-model="form.version" placeholder="如 1.0.3" style="width: 200px;"></el-input>
@@ -134,6 +134,7 @@ export default {
   data() {
     return {
       loading: false,
+      isAdmin: localStorage.getItem('isAdmin') === '1',
       publishing: false,
       publishDialog: false,
       list: [],
@@ -168,6 +169,7 @@ export default {
       }
     },
     openPublishDialog() {
+      if (!this.isAdmin) return
       const d = new Date()
       const pad = n => String(n).padStart(2, '0')
       this.form = {

@@ -42,6 +42,11 @@
           <span class="order-no link-text" @click="goJdOrder(scope.row.order_no)">{{ scope.row.order_no }}</span>
         </template>
       </el-table-column>
+      <el-table-column prop="order_status" label="订单状态" width="95" align="center">
+        <template slot-scope="scope">
+          <el-tag size="mini" :type="orderStatusType(scope.row.order_status)">{{ orderStatusText(scope.row.order_status) }}</el-tag>
+        </template>
+      </el-table-column>
       <el-table-column prop="shop_name" label="店铺名称" width="110">
         <template slot-scope="scope">
           {{ scope.row.shop_name | maskShopName }}
@@ -135,6 +140,16 @@ export default {
     }
   },
   methods: {
+    orderStatusText(status) {
+      return String(status || '').trim() || '已完成'
+    },
+    orderStatusType(status) {
+      const text = this.orderStatusText(status)
+      if (text === '已取消') return 'info'
+      if (text === '已完成') return 'success'
+      if (text.includes('待')) return 'warning'
+      return ''
+    },
     goJdOrder(orderNo) {
       if (orderNo) {
         window.open(APP_CONFIG.JD_ORDER_DETAIL_URL + orderNo, '_blank')
